@@ -72,11 +72,11 @@ for k=1:length(sites)
 
    
     
-    plot(p.axdx, t1h(p.skip+1:end), dx(p.skip+1:end))
+    plot(p.axdx, t1h(p.skip+1:end), dx(p.skip+1:end));hold(p.axdx,"on");plot(p.axdx, median(reshape(t1h(p.skip+1:p.skip+10*floor((numel(t1h)-p.skip)/10)), 10, []), 1, 'omitnan'), median(reshape(dx(p.skip+1:p.skip+10*floor((numel(dx)-p.skip)/10)), 10, []), 1, 'omitnan'), 'k')
     % plot(p.axx,t1h(p.skip+1:end), x1h(p.skip+1:end), t2h(p.skip+1:end), x2h(p.skip+1:end))
     plot(p.axx,t1(p.skip+1:end), x1h(p.skip+1:end), t2(p.skip+1:end), x2h(p.skip+1:end))
     
-    plot(p.axdy, t1h(p.skip+1:end), dy(p.skip+1:end))
+    plot(p.axdy, t1h(p.skip+1:end), dy(p.skip+1:end));hold(p.axdy,"on");plot(p.axdy, median(reshape(t1h(p.skip+1:p.skip+10*floor((numel(t1h)-p.skip)/10)), 10, []), 1, 'omitnan'), median(reshape(dy(p.skip+1:p.skip+10*floor((numel(dy)-p.skip)/10)), 10, []), 1, 'omitnan'), 'k')
     plot(p.axy, t1h(p.skip+1:end), y1h(p.skip+1:end), t2h(p.skip+1:end), y2h(p.skip+1:end))
 
     hold(p.axdx,"on")
